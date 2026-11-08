@@ -376,3 +376,6 @@ Vercel Supabase設定見直し
 
 ## 2026/11/05
 AtCoder Problems B問題埋め
+
+## 2026/11/08
+AtCoder Problems B問題埋め
