@@ -379,3 +379,6 @@ AtCoder Problems B問題埋め
 
 ## 2026/11/08
 AtCoder Problems B問題埋め
+
+## 2026/11/10
+AtCoder Problems B問題埋め
