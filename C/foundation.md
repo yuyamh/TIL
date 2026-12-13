@@ -21,3 +21,18 @@ printf("%c", 'A'); → A
 scanf("%d", &変数);<br>
 （%dの箇所は適宜変える）<br>
 変数名の前の&は変数の場所（アドレス）を渡す印。<br>
+
+
+- data.lengthみたいな、データのサイズを表す書き方<br>
+sizeof 演算子で計算する
+
+```
+int data[5] = {10, 20, 30, 40, 50};
+
+// 配列全体のサイズ(20バイト) ÷ 1要素のサイズ(4バイト) = 5
+int length = sizeof(data) / sizeof(data[0]);
+
+for (int i = 0; i < length; i++) {
+    printf("%d ", data[i]);
+}
+```
